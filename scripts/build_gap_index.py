@@ -97,6 +97,7 @@ SITE_FOOTER = """  <footer class="wg-footer">
 # The public form for a wheel that doesn't install, import or run (.github/ISSUE_TEMPLATE/broken-wheel.yml), and
 # GitHub's private report for one that looks unsafe (SECURITY.md).
 BROKEN_WHEEL_URL = "https://github.com/wheelgap/wheels/issues/new?template=broken-wheel.yml"
+REQUEST_WHEEL_URL = "https://github.com/wheelgap/wheels/issues/new?template=gap-wheel-request.yml"
 ADVISORY_URL = "https://github.com/wheelgap/wheels/security/advisories/new"
 
 
@@ -594,10 +595,11 @@ def human_page(
     <p class="lede">Some popular Python packages don't have a wheel on PyPI yet for Windows on ARM, for free-threaded Python 3.14t, for Alpine Linux on ARM or for Python 3.15. When that happens pip tries to build them from source, which needs Rust or a C compiler and often fails. These are the missing wheels. {count} so far.</p>
   </header>
   <main class="wrap">
-    <p>These wheels are unofficial. wheelgap builds each one from the sdist PyPI has for that release. The package's maintainers didn't build them and haven't reviewed them. If one doesn't work or looks wrong, <a href="#report_a_problem">report it here</a>, not to the package. How they're built and checked: <a href="#how_made">below</a>, and the <a href="https://github.com/wheelgap/wheels">source and threat model</a>.</p>
+    <p>These wheels are unofficial. wheelgap builds each one from the sdist PyPI has for that release. The package's maintainers didn't build them and haven't reviewed them. If one doesn't work or looks wrong, <a href="#report_a_problem">report it here</a>, not to the package. If a wheel is missing, <a href="{e(REQUEST_WHEEL_URL)}">request a wheel</a>. How they're built and checked: <a href="#how_made">below</a>, and the <a href="https://github.com/wheelgap/wheels">source and threat model</a>.</p>
     <section>
       <h2 id="published_wheels">Published wheels</h2>
-{table}    </section>
+{table}      <p>Don't see the package you need? <a href="{e(REQUEST_WHEEL_URL)}">Request a wheel</a>.</p>
+    </section>
     <section>
       <h2>How to use it</h2>
       <p>Let <a href="https://github.com/wheelgap/wheelgap">wheelgap</a> 0.14.0 or later check your requirements file or lockfile:</p>

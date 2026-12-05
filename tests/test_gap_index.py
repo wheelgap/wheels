@@ -392,6 +392,14 @@ class Index(unittest.TestCase):
         self.assertIn("Content-Security-Policy", page)
         self.assertNotIn("<script", page)
 
+    def test_human_page_links_the_request_form_before_and_after_the_table(self):
+        page = build_gap_index.human_page(build_gap_index.projects([wheel()]))
+        url = 'href="https://github.com/wheelgap/wheels/issues/new?template=gap-wheel-request.yml"'
+        intro, published = page.split('<h2 id="published_wheels">', 1)
+        self.assertEqual(intro.count(url), 1)
+        self.assertEqual(published.split("</table>", 1)[1].split("</section>", 1)[0].count(url), 1)
+        self.assertEqual(page.count(url), 2)
+
     def test_each_row_in_the_index_links_the_report_form_with_its_file_name(self):
         lz4 = "lz4-4.4.5-cp314-cp314-win_arm64.whl"
         page = (self.build([wheel(), wheel(name="lz4", file=lz4, version="4.4.5")]) / "index.html").read_text()

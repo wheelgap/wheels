@@ -350,6 +350,13 @@ Not covered yet: Windows (a recipe there needs MSVC build steps and a way to sho
 build, and `./configure` isn't one) and musl (the same recipe may well work in the Alpine image, but nobody has
 built and tested it there, so it isn't listed).
 
+## Requesting a wheel
+
+If the [published wheels](https://wheelgap.github.io/wheels/#published_wheels) don't include the package and
+target you need, [request a wheel](https://github.com/wheelgap/wheels/issues/new?template=gap-wheel-request.yml).
+Include the PyPI package name and target Python and platform. Requests help prioritise builds from PyPI
+source distributions, subject to maintainer opt-outs and build availability.
+
 ## Reporting a wheel that doesn't work
 
 If a published wheel fails to install or import, or crashes while the same source
