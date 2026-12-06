@@ -14,12 +14,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts import build_gap_index, gap_wheels
+from scripts import build_gap_index, build_lab, gap_wheels
 
 ROOT = Path(__file__).resolve().parents[1] / "data"
 WHEELS = ROOT / "gap-wheels.json"
 REQUESTS = ROOT / "gap-wheel-requests.json"
 OPTOUT = ROOT / "gap-wheels-optout.txt"
+
 
 ENTRY_KEYS = {
     "name", "version", "target", "wheel", "sha256", "sdist", "sdist_sha256",
@@ -401,6 +402,17 @@ class PublishedData(unittest.TestCase):
                       ">=3.*", "~=3.9.*", ">=3.9,", ",>=3.9", ">=3.9;<4", ">=3.9 <4", "==*", ">=\u0663.9"):  # fmt: skip
             with self.subTest(value=value), self.assertRaises(ValueError):
                 excluding_clause(value, py314)
+
+
+def test_gap_wheel_request_lists_every_build_target():
+    form = ROOT.parent / ".github" / "ISSUE_TEMPLATE" / "gap-wheel-request.yml"
+    lines = form.read_text(encoding="utf-8").splitlines()
+    target = lines.index("    id: target")
+    options = lines.index("      options:", target) + 1
+    end = lines.index("    validations:", options)
+    labels = [line.removeprefix("        - ") for line in lines[options:end]]
+    assert labels.pop() == "Another platform or Python"
+    assert sorted(label.rsplit("(", 1)[-1].removesuffix(")") for label in labels) == sorted(build_lab.TARGETS)
 
 
 if __name__ == "__main__":
