@@ -1350,6 +1350,235 @@
    "publish_run": "https://github.com/wheelgap/wheels/actions/runs/44831141560"
   },
   {
+   "name": "numpy-financial",
+   "version": "1.1.0",
+   "target": "3.15 linux-x86_64",
+   "wheel": "numpy_financial-1.1.0-cp315-cp315-manylinux_2_28_x86_64.whl",
+   "sha256": "1f4fe523f49ab033a6f885abfa382b067f58729cb0c6810e3cf6d2f3f9859ce9",
+   "sdist": "numpy_financial-1.1.0.tar.gz",
+   "sdist_sha256": "45d45578473ff1bc5cebd586c42f7d0821ac5d7d7cd87f7289a58d0a6c9ad71c",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46493733191",
+    "https://github.com/wheelgap/wheels/actions/runs/46493749117"
+   ],
+   "tools": {
+    "lock_sha256": "b675025a13159d9f69adfa8355b02d1237930b55e74be5c5099557fc412c0fd6",
+    "packages": [
+     {
+      "name": "cython",
+      "version": "3.3.2",
+      "sha256": "f87d479106fa67bf06808ae80e6c02eefa0e0ebf597e42e6a8653b038372d18f",
+      "filename": "cython-3.3.2-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+     },
+     {
+      "name": "meson",
+      "version": "1.12.1",
+      "sha256": "930bc7542cbd9f57009e182fd014eba48cf1a0180a7b9006d2d32d8f168d8b02",
+      "filename": "meson-1.12.1-py3-none-any.whl"
+     },
+     {
+      "name": "meson-python",
+      "version": "0.22.1",
+      "sha256": "258fde948cf45aab5df23fcc9e17a9050ee73d4e1002fe6cf86519f61c414778",
+      "filename": "meson_python-0.22.1-py3-none-any.whl"
+     },
+     {
+      "name": "ninja",
+      "version": "1.13.2",
+      "sha256": "65a24341b5ac09fcadcc37082660be40a94174e51a937fabf6e2cae26225fa2c",
+      "filename": "ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+     },
+     {
+      "name": "numpy",
+      "version": "2.5.5",
+      "sha256": "9c3e1ac3cd5d3329f4d38709ff4c21f0621bbe8779c094d6de8ec8347246fcdc",
+      "filename": "numpy-2.5.5-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "patchelf",
+      "version": "0.19.3.0",
+      "sha256": "1668a30fcc414debbb1604cd0a361b2f28a33a0ff6e74a74bc71766ee746e21f",
+      "filename": "patchelf-0.19.3.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyproject-metadata",
+      "version": "0.12.1",
+      "sha256": "f7162d580a96386a8eb096da06215f981f547d1490f03055ef99e323bc2da427",
+      "filename": "pyproject_metadata-0.12.1-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [
+     {
+      "name": "auditwheel",
+      "version": "6.8.2",
+      "sha256": "05fd2dd4b743217cd5f66066adc95b03a079424b1f0a878ad1e40fe2cdea4704",
+      "filename": "auditwheel-6.8.2-py3-none-any.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "patchelf",
+      "version": "0.19.1.0",
+      "sha256": "a8f6331ccf40c345507279f755f4a38c2cb00b9efda746fd43c17713cce0aba4",
+      "filename": "patchelf-0.19.1.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyelftools",
+      "version": "0.33",
+      "sha256": "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036",
+      "filename": "pyelftools-0.33-py3-none-any.whl"
+     }
+    ],
+    "repair_tools": [
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (main, Nov 13 2026, 20:21:41) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+    "runner_image": "quay.io/pypa/manylinux_2_28_x86_64@sha256:d086f64cddcace250ef0f0073583c51b8298159303290a730c9f59bd91edfd2c",
+    "compiler": {
+     "cc": "/opt/rh/gcc-toolset-14/root/usr/bin/cc: cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11) Copyright (C) 2024 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+     "link": "/opt/rh/gcc-toolset-14/root/usr/bin/ld: GNU ld version 2.41-4.el8_10.1 Copyright (C) 2023 Free Software Foundation, Inc. This program is free software; you may redistribute it under the terms of the GNU General Public License version 3 or (at your option) a later version. This program has absolutely no warranty.",
+     "rustc": "/root/.cargo/bin/rustc: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-unknown-linux-gnu release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.4.4 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.13",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "numpy-financial",
+   "version": "1.1.0",
+   "target": "3.15 win-amd64",
+   "wheel": "numpy_financial-1.1.0-cp315-cp315-win_amd64.whl",
+   "sha256": "d7032eb03cf2e796575c48164f7ddd7bb5d66ea934a363023bcf303eb9a52825",
+   "sdist": "numpy_financial-1.1.0.tar.gz",
+   "sdist_sha256": "45d45578473ff1bc5cebd586c42f7d0821ac5d7d7cd87f7289a58d0a6c9ad71c",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46493762126",
+    "https://github.com/wheelgap/wheels/actions/runs/46493775738"
+   ],
+   "tools": {
+    "lock_sha256": "233db1a3d27e6a3e65ebc04bd59704972e9821cfe612410207a48e9aa916356f",
+    "packages": [
+     {
+      "name": "cython",
+      "version": "3.3.2",
+      "sha256": "a15465611e6b5b12ae8822a45f53ecc7b0fe47b4e36d21be7d816079fdc7438b",
+      "filename": "cython-3.3.2-cp315-cp315-win_amd64.whl"
+     },
+     {
+      "name": "meson",
+      "version": "1.12.1",
+      "sha256": "930bc7542cbd9f57009e182fd014eba48cf1a0180a7b9006d2d32d8f168d8b02",
+      "filename": "meson-1.12.1-py3-none-any.whl"
+     },
+     {
+      "name": "meson-python",
+      "version": "0.22.1",
+      "sha256": "258fde948cf45aab5df23fcc9e17a9050ee73d4e1002fe6cf86519f61c414778",
+      "filename": "meson_python-0.22.1-py3-none-any.whl"
+     },
+     {
+      "name": "ninja",
+      "version": "1.13.2",
+      "sha256": "1293f4078278b70d0ee4b6cc8f3a9e030656c9b2f59909970343c4fe76070118",
+      "filename": "ninja-1.13.2-py3-none-win_amd64.whl"
+     },
+     {
+      "name": "numpy",
+      "version": "2.5.5",
+      "sha256": "ae9cfe4e985139c5f2db69d4310de7348bd0abc02cfdc06991c4419065f6fdca",
+      "filename": "numpy-2.5.5-cp315-cp315-win_amd64.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyproject-metadata",
+      "version": "0.12.1",
+      "sha256": "f7162d580a96386a8eb096da06215f981f547d1490f03055ef99e323bc2da427",
+      "filename": "pyproject_metadata-0.12.1-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "runner_image": "20261123.321.1",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for x64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename[,[n",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.0 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "BSD-3-Clause",
+   "requires_python": ">=3.13",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
    "name": "orjson",
    "version": "3.13.0",
    "target": "3.15 linux-x86_64",
@@ -1473,6 +1702,205 @@
    "batch": "https://github.com/wheelgap/tracker/actions/runs/43894336463",
    "published": "2026-11-16",
    "publish_run": "https://github.com/wheelgap/tracker/actions/runs/43894336463"
+  },
+  {
+   "name": "pybcj",
+   "version": "1.0.8",
+   "target": "3.15 linux-x86_64",
+   "wheel": "pybcj-1.0.8-cp315-cp315-manylinux_2_28_x86_64.whl",
+   "sha256": "128fce7178441e0fb47ef2355818f21fd70574b270978c1f8de4b10ca6a9f78c",
+   "sdist": "pybcj-1.0.8.tar.gz",
+   "sdist_sha256": "6818270692912d47e81ccd777b7d0ed2ad3a19ef7aaead3735b38048c80bf368",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46494426521",
+    "https://github.com/wheelgap/wheels/actions/runs/46494442734"
+   ],
+   "tools": {
+    "lock_sha256": "8e26ab5d46c2b5cd27b0b014f1f3a206ed83c606a52b0b196444e569fabc3b60",
+    "packages": [
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools-scm",
+      "version": "10.3.4",
+      "sha256": "82f34c3e3084fc2b57d397200637cc13f2338004052d2fee47baa5f0e902464e",
+      "filename": "setuptools_scm-10.3.4-py3-none-any.whl"
+     },
+     {
+      "name": "vcs-versioning",
+      "version": "2.6.0",
+      "sha256": "f8bebd1302ebc12e67ceb30fc7dd698ec969414b6fa43b30c3f14ac9b1e72c41",
+      "filename": "vcs_versioning-2.6.0-py3-none-any.whl"
+     },
+     {
+      "name": "wheel",
+      "version": "0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "filename": "wheel-0.48.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [
+     {
+      "name": "auditwheel",
+      "version": "6.8.2",
+      "sha256": "05fd2dd4b743217cd5f66066adc95b03a079424b1f0a878ad1e40fe2cdea4704",
+      "filename": "auditwheel-6.8.2-py3-none-any.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "patchelf",
+      "version": "0.19.1.0",
+      "sha256": "a8f6331ccf40c345507279f755f4a38c2cb00b9efda746fd43c17713cce0aba4",
+      "filename": "patchelf-0.19.1.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyelftools",
+      "version": "0.33",
+      "sha256": "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036",
+      "filename": "pyelftools-0.33-py3-none-any.whl"
+     }
+    ],
+    "repair_tools": [
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (main, Nov 13 2026, 20:21:41) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+    "runner_image": "quay.io/pypa/manylinux_2_28_x86_64@sha256:d086f64cddcace250ef0f0073583c51b8298159303290a730c9f59bd91edfd2c",
+    "compiler": {
+     "cc": "/opt/rh/gcc-toolset-14/root/usr/bin/cc: cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11) Copyright (C) 2024 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+     "link": "/opt/rh/gcc-toolset-14/root/usr/bin/ld: GNU ld version 2.41-4.el8_10.1 Copyright (C) 2023 Free Software Foundation, Inc. This program is free software; you may redistribute it under the terms of the GNU General Public License version 3 or (at your option) a later version. This program has absolutely no warranty.",
+     "rustc": "/root/.cargo/bin/rustc: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-unknown-linux-gnu release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.4.4 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "LGPL-2.1-or-later",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "pybcj",
+   "version": "1.0.8",
+   "target": "3.15 win-amd64",
+   "wheel": "pybcj-1.0.8-cp315-cp315-win_amd64.whl",
+   "sha256": "32fe0d40084028c731add939e7e80beb3bb21c81805983d2f557402974fa5357",
+   "sdist": "pybcj-1.0.8.tar.gz",
+   "sdist_sha256": "6818270692912d47e81ccd777b7d0ed2ad3a19ef7aaead3735b38048c80bf368",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46494458088",
+    "https://github.com/wheelgap/wheels/actions/runs/46494476174"
+   ],
+   "tools": {
+    "lock_sha256": "1af4389d1d57ea70cb34b72e6e794de70051b3769a55bd9c82e8cf98775e86c4",
+    "packages": [
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools-scm",
+      "version": "10.3.4",
+      "sha256": "82f34c3e3084fc2b57d397200637cc13f2338004052d2fee47baa5f0e902464e",
+      "filename": "setuptools_scm-10.3.4-py3-none-any.whl"
+     },
+     {
+      "name": "vcs-versioning",
+      "version": "2.6.0",
+      "sha256": "f8bebd1302ebc12e67ceb30fc7dd698ec969414b6fa43b30c3f14ac9b1e72c41",
+      "filename": "vcs_versioning-2.6.0-py3-none-any.whl"
+     },
+     {
+      "name": "wheel",
+      "version": "0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "filename": "wheel-0.48.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "runner_image": "20261123.321.1",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for x64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename[,[n",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.0 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "LGPL-2.1-or-later",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
   },
   {
    "name": "pyclipper",
@@ -1916,6 +2344,169 @@
    "publish_run": "https://github.com/wheelgap/tracker/actions/runs/43876448691"
   },
   {
+   "name": "pyiceberg-core",
+   "version": "0.11.0",
+   "target": "3.14t linux-x86_64",
+   "wheel": "pyiceberg_core-0.11.0-cp314-cp314t-manylinux_2_28_x86_64.whl",
+   "sha256": "85a33fb9b3027dd4fbff167343bd846b295e98381aff6050c145cf8136dc9382",
+   "sdist": "pyiceberg_core-0.11.0.tar.gz",
+   "sdist_sha256": "ce52bd4ba0a69011b0a110275cf2711790c9c420e2dd0aa188adbec4c3a8e724",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46494937725",
+    "https://github.com/wheelgap/wheels/actions/runs/46494955319"
+   ],
+   "tools": {
+    "lock_sha256": "60810fdea0ac6844a047f80da475b250a16ca2e15bee14e46a09197fa81f9471",
+    "packages": [
+     {
+      "name": "maturin",
+      "version": "1.16.0",
+      "sha256": "837db2f4d93d4899c3ac393fb3cc9eebf35b6002336e5d574f4a4fb6c49fe283",
+      "filename": "maturin-1.16.0-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.musllinux_1_1_x86_64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [
+     {
+      "name": "auditwheel",
+      "version": "6.8.2",
+      "sha256": "05fd2dd4b743217cd5f66066adc95b03a079424b1f0a878ad1e40fe2cdea4704",
+      "filename": "auditwheel-6.8.2-py3-none-any.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "patchelf",
+      "version": "0.19.1.0",
+      "sha256": "a8f6331ccf40c345507279f755f4a38c2cb00b9efda746fd43c17713cce0aba4",
+      "filename": "patchelf-0.19.1.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyelftools",
+      "version": "0.33",
+      "sha256": "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036",
+      "filename": "pyelftools-0.33-py3-none-any.whl"
+     }
+    ],
+    "repair_tools": [
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.14.10",
+    "python_build": "3.14.10 free-threading build (main, Nov 13 2026, 20:21:51) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+    "runner_image": "quay.io/pypa/manylinux_2_28_x86_64@sha256:d086f64cddcace250ef0f0073583c51b8298159303290a730c9f59bd91edfd2c",
+    "compiler": {
+     "cc": "/opt/rh/gcc-toolset-14/root/usr/bin/cc: cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11) Copyright (C) 2024 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+     "link": "/opt/rh/gcc-toolset-14/root/usr/bin/ld: GNU ld version 2.41-4.el8_10.1 Copyright (C) 2023 Free Software Foundation, Inc. This program is free software; you may redistribute it under the terms of the GNU General Public License version 3 or (at your option) a later version. This program has absolutely no warranty.",
+     "rustc": "/root/.cargo/bin/rustc: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-unknown-linux-gnu release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.4.4 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "Apache Software License",
+   "requires_python": "<4,>=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "pyinstrument",
+   "version": "5.1.4",
+   "target": "3.14 win-arm64",
+   "wheel": "pyinstrument-5.1.4-cp314-cp314-win_arm64.whl",
+   "sha256": "a35e81334c63134588830e1bcf9f6067d581a78dc4a1d008b3d5e193b6da4e74",
+   "sdist": "pyinstrument-5.1.4.tar.gz",
+   "sdist_sha256": "131c424866d4aba7cf758a5f355cbb34eee6112f0f67cfb3d167e52c54874acb",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46494968255",
+    "https://github.com/wheelgap/wheels/actions/runs/46494986856"
+   ],
+   "tools": {
+    "lock_sha256": "166bde4ec41cab197ed066a75d176e29db8311f2b2d538994417411157e2eb76",
+    "packages": [
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "wheel",
+      "version": "0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "filename": "wheel-0.48.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.14.10",
+    "python_build": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 18:26:59) [MSC v.1944 64 bit (ARM64)]",
+    "runner_image": "20261123.225.2",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for ARM64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\M",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: aarch64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.1 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "BSD License",
+   "requires_python": ">=3.8",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
    "name": "pymongo",
    "version": "4.20.0",
    "target": "3.14 musl-aarch64",
@@ -1933,6 +2524,719 @@
    "batch": "https://github.com/wheelgap/wheels/actions/runs/44076251947",
    "published": "2026-11-17",
    "publish_run": "https://github.com/wheelgap/wheels/actions/runs/44076251947"
+  },
+  {
+   "name": "pymongo",
+   "version": "4.20.2",
+   "target": "3.14 musl-aarch64",
+   "wheel": "pymongo-4.20.2-cp314-cp314-musllinux_1_2_aarch64.whl",
+   "sha256": "21b2a386d66d3a35f991cc790586c933ea0be90a46b25f718479d61e1fae23f9",
+   "sdist": "pymongo-4.20.2.tar.gz",
+   "sdist_sha256": "b6407c115176d9aef64594630b8f79ea10d8a272dc2df586b158534d7e152e16",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495009407",
+    "https://github.com/wheelgap/wheels/actions/runs/46495026886"
+   ],
+   "tools": {
+    "lock_sha256": "efbd46aa306ec8fcaf44f090c0904c0336126862f77a4f32b9aa7ebf5e34ef07",
+    "packages": [
+     {
+      "name": "hatch-requirements-txt",
+      "version": "0.4.1",
+      "sha256": "13c6ab7707cbc0aba128b3626dacae4be7065f1dbafc792461c9f547b3c3ffde",
+      "filename": "hatch_requirements_txt-0.4.1-py3-none-any.whl"
+     },
+     {
+      "name": "hatchling",
+      "version": "1.33.0",
+      "sha256": "415290b84f464d2884303fca8974d38e7b85579069fab02a15db0828fbb1446d",
+      "filename": "hatchling-1.33.0-py3-none-any.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pathspec",
+      "version": "1.1.1",
+      "sha256": "a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189",
+      "filename": "pathspec-1.1.1-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+      "filename": "pluggy-1.7.0-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "tomlkit",
+      "version": "0.15.3",
+      "sha256": "a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1",
+      "filename": "tomlkit-0.15.3-py3-none-any.whl"
+     },
+     {
+      "name": "trove-classifiers",
+      "version": "2026.9.21.13",
+      "sha256": "8b1ff4f9c191b1040b71c37f1e445ab99732911e3cd91de52838453a854d7a17",
+      "filename": "trove_classifiers-2026.9.21.13-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [
+     {
+      "name": "auditwheel",
+      "version": "6.8.2",
+      "sha256": "05fd2dd4b743217cd5f66066adc95b03a079424b1f0a878ad1e40fe2cdea4704",
+      "filename": "auditwheel-6.8.2-py3-none-any.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "patchelf",
+      "version": "0.19.1.0",
+      "sha256": "b5c3dec03b89db2bb0df301d316360847eeaf72c6fb6ddde0227326655edabb4",
+      "filename": "patchelf-0.19.1.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.musllinux_1_1_aarch64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyelftools",
+      "version": "0.33",
+      "sha256": "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036",
+      "filename": "pyelftools-0.33-py3-none-any.whl"
+     }
+    ],
+    "repair_tools": [
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.14.10",
+    "python_build": "3.14.10 (main, Nov  5 2026, 19:23:03) [GCC 15.2.0]",
+    "runner_image": "python:3.14-alpine@sha256:5862d971d1f0ae26b258cefa4e893556b1d3aba81bd2ff30888704ad378bab67",
+    "compiler": {
+     "cc": "/usr/bin/cc: cc (Alpine 15.2.0) 15.2.0 Copyright (C) 2025 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+     "link": "/usr/bin/ld: GNU ld (GNU Binutils) 2.45.1 Copyright (C) 2025 Free Software Foundation, Inc. This program is free software; you may redistribute it under the terms of the GNU General Public License version 3 or (at your option) a later version. This program has absolutely no warranty.",
+     "rustc": "/root/.cargo/bin/rustc: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: aarch64-unknown-linux-musl release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": ""
+    }
+   },
+   "licence": "Apache-2.0",
+   "requires_python": ">=3.11",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "pyppmd",
+   "version": "1.3.1",
+   "target": "3.15 linux-x86_64",
+   "wheel": "pyppmd-1.3.1-cp315-cp315-manylinux_2_28_x86_64.whl",
+   "sha256": "0164d89281fa8f3b7da45af4a467459984ac36eac1270c8bd4e74b686d6f837b",
+   "sdist": "pyppmd-1.3.1.tar.gz",
+   "sdist_sha256": "ced527f08ade4408c1bfc5264e9f97ffac8d221c9d13eca4f35ec1ec0c7b6b2e",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495043317",
+    "https://github.com/wheelgap/wheels/actions/runs/46495062646"
+   ],
+   "tools": {
+    "lock_sha256": "2d5a52de7d08987fdbf46a6215eb662aea403b86c1bef91207479ae6d5038e8c",
+    "packages": [
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools-scm",
+      "version": "10.3.4",
+      "sha256": "82f34c3e3084fc2b57d397200637cc13f2338004052d2fee47baa5f0e902464e",
+      "filename": "setuptools_scm-10.3.4-py3-none-any.whl"
+     },
+     {
+      "name": "vcs-versioning",
+      "version": "2.6.0",
+      "sha256": "f8bebd1302ebc12e67ceb30fc7dd698ec969414b6fa43b30c3f14ac9b1e72c41",
+      "filename": "vcs_versioning-2.6.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [
+     {
+      "name": "auditwheel",
+      "version": "6.8.2",
+      "sha256": "05fd2dd4b743217cd5f66066adc95b03a079424b1f0a878ad1e40fe2cdea4704",
+      "filename": "auditwheel-6.8.2-py3-none-any.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "patchelf",
+      "version": "0.19.1.0",
+      "sha256": "a8f6331ccf40c345507279f755f4a38c2cb00b9efda746fd43c17713cce0aba4",
+      "filename": "patchelf-0.19.1.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyelftools",
+      "version": "0.33",
+      "sha256": "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036",
+      "filename": "pyelftools-0.33-py3-none-any.whl"
+     }
+    ],
+    "repair_tools": [
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (main, Nov 13 2026, 20:21:41) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+    "runner_image": "quay.io/pypa/manylinux_2_28_x86_64@sha256:d086f64cddcace250ef0f0073583c51b8298159303290a730c9f59bd91edfd2c",
+    "compiler": {
+     "cc": "/opt/rh/gcc-toolset-14/root/usr/bin/cc: cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11) Copyright (C) 2024 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+     "link": "/opt/rh/gcc-toolset-14/root/usr/bin/ld: GNU ld version 2.41-4.el8_10.1 Copyright (C) 2023 Free Software Foundation, Inc. This program is free software; you may redistribute it under the terms of the GNU General Public License version 3 or (at your option) a later version. This program has absolutely no warranty.",
+     "rustc": "/root/.cargo/bin/rustc: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-unknown-linux-gnu release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.4.4 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "LGPL-2.1-or-later",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "pyppmd",
+   "version": "1.3.1",
+   "target": "3.15 win-amd64",
+   "wheel": "pyppmd-1.3.1-cp315-cp315-win_amd64.whl",
+   "sha256": "eebc8be4eb90f8b32c1994af1e42c286b01eee1fcfb4bbb9ee5b397872ea19bb",
+   "sdist": "pyppmd-1.3.1.tar.gz",
+   "sdist_sha256": "ced527f08ade4408c1bfc5264e9f97ffac8d221c9d13eca4f35ec1ec0c7b6b2e",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495079943",
+    "https://github.com/wheelgap/wheels/actions/runs/46495094927"
+   ],
+   "tools": {
+    "lock_sha256": "a017344de9599267c3a274354874a0a749f0365e5b1d65481db1fce7ac70bd35",
+    "packages": [
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools-scm",
+      "version": "10.3.4",
+      "sha256": "82f34c3e3084fc2b57d397200637cc13f2338004052d2fee47baa5f0e902464e",
+      "filename": "setuptools_scm-10.3.4-py3-none-any.whl"
+     },
+     {
+      "name": "vcs-versioning",
+      "version": "2.6.0",
+      "sha256": "f8bebd1302ebc12e67ceb30fc7dd698ec969414b6fa43b30c3f14ac9b1e72c41",
+      "filename": "vcs_versioning-2.6.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "runner_image": "20261123.321.1",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for x64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename[,[n",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.0 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "LGPL-2.1-or-later",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "python-bidi",
+   "version": "0.6.12",
+   "target": "3.14 win-arm64",
+   "wheel": "python_bidi-0.6.12-cp314-cp314-win_arm64.whl",
+   "sha256": "f14425fef03e0821126d76e446b6e9bb5963aa5d480e8ea3358d16f618c7b38e",
+   "sdist": "python_bidi-0.6.12.tar.gz",
+   "sdist_sha256": "bef41af9bfd16fc6cfc31d8b72a87023b52b5ebd468d9ff2f331a6843b2dad82",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495148067",
+    "https://github.com/wheelgap/wheels/actions/runs/46495167259"
+   ],
+   "tools": {
+    "lock_sha256": "767dea20afdf118567f3a82691b47bdb1e5d45d7ef83270c9cb968ead77de4bb",
+    "packages": [
+     {
+      "name": "maturin",
+      "version": "1.16.0",
+      "sha256": "95f34ce53249fb7095ff4f2aff64d2562c511d6edf3e216c15dbffcd82b72b4f",
+      "filename": "maturin-1.16.0-py3-none-win_arm64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.14.10",
+    "python_build": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 18:26:59) [MSC v.1944 64 bit (ARM64)]",
+    "runner_image": "20261123.225.2",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for ARM64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\M",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: aarch64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.1 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "GNU Library or Lesser General Public License (LGPL)",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "python-bidi",
+   "version": "0.6.12",
+   "target": "3.14t win-arm64",
+   "wheel": "python_bidi-0.6.12-cp314-cp314t-win_arm64.whl",
+   "sha256": "fe4b791843971e5ff3b01f6f47d077df2aefd12c33973ede8cdd5d18384aace8",
+   "sdist": "python_bidi-0.6.12.tar.gz",
+   "sdist_sha256": "bef41af9bfd16fc6cfc31d8b72a87023b52b5ebd468d9ff2f331a6843b2dad82",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495184613",
+    "https://github.com/wheelgap/wheels/actions/runs/46495199038"
+   ],
+   "tools": {
+    "lock_sha256": "43b5cd483dd4784db82f4c78ddf504f97dcb7ac3084dd2592e0078b8f3be5973",
+    "packages": [
+     {
+      "name": "maturin",
+      "version": "1.16.0",
+      "sha256": "95f34ce53249fb7095ff4f2aff64d2562c511d6edf3e216c15dbffcd82b72b4f",
+      "filename": "maturin-1.16.0-py3-none-win_arm64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.14.10",
+    "python_build": "3.14.10 free-threading build (tags/v3.14.10:b703b2c, Oct 25 2026, 18:21:34) [MSC v.1944 64 bit (ARM64)]",
+    "runner_image": "20261123.225.2",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for ARM64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\M",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: aarch64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.1 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "GNU Library or Lesser General Public License (LGPL)",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "python-crfsuite",
+   "version": "0.9.12",
+   "target": "3.14 win-arm64",
+   "wheel": "python_crfsuite-0.9.12-cp314-cp314-win_arm64.whl",
+   "sha256": "bf5cb8eefefe8f91fa7637caeae67363a512a17426141b7ea9a975c60041235b",
+   "sdist": "python_crfsuite-0.9.12.tar.gz",
+   "sdist_sha256": "db37fccc3bd8f0c49c28a7697ca79c89d67b3fd5bf119122866169240ac4c480",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495220287",
+    "https://github.com/wheelgap/wheels/actions/runs/46495236958"
+   ],
+   "tools": {
+    "lock_sha256": "c41ba7c87fbca1cff74b0b3fe9346601f491ed9f41fe761b48bc8c965505e06a",
+    "packages": [
+     {
+      "name": "cython",
+      "version": "3.3.2",
+      "sha256": "5e7e8d959ad262d1cda9e4a43b19cfc8c84b78830cf39d8a402e985dd9e7b5e5",
+      "filename": "cython-3.3.2-cp39-abi3-win_arm64.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "wheel",
+      "version": "0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "filename": "wheel-0.48.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.14.10",
+    "python_build": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 18:26:59) [MSC v.1944 64 bit (ARM64)]",
+    "runner_image": "20261123.225.2",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for ARM64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\M",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostarm64\\arm64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: aarch64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.1 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "MIT License",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "python-crfsuite",
+   "version": "0.9.12",
+   "target": "3.15 linux-x86_64",
+   "wheel": "python_crfsuite-0.9.12-cp315-cp315-manylinux_2_28_x86_64.whl",
+   "sha256": "ea0882013049897d44fa345cbd0185508c66920d85ff5d0c83c101824812c92c",
+   "sdist": "python_crfsuite-0.9.12.tar.gz",
+   "sdist_sha256": "db37fccc3bd8f0c49c28a7697ca79c89d67b3fd5bf119122866169240ac4c480",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495250941",
+    "https://github.com/wheelgap/wheels/actions/runs/46495269329"
+   ],
+   "tools": {
+    "lock_sha256": "44448d39ad16ce3b98a2c860b5087113ae32d88ccf3f777f9c8d7f3c6158f1cf",
+    "packages": [
+     {
+      "name": "cython",
+      "version": "3.3.2",
+      "sha256": "f87d479106fa67bf06808ae80e6c02eefa0e0ebf597e42e6a8653b038372d18f",
+      "filename": "cython-3.3.2-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "wheel",
+      "version": "0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "filename": "wheel-0.48.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [
+     {
+      "name": "auditwheel",
+      "version": "6.8.2",
+      "sha256": "05fd2dd4b743217cd5f66066adc95b03a079424b1f0a878ad1e40fe2cdea4704",
+      "filename": "auditwheel-6.8.2-py3-none-any.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "patchelf",
+      "version": "0.19.1.0",
+      "sha256": "a8f6331ccf40c345507279f755f4a38c2cb00b9efda746fd43c17713cce0aba4",
+      "filename": "patchelf-0.19.1.0-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.musllinux_1_1_x86_64.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "pyelftools",
+      "version": "0.33",
+      "sha256": "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036",
+      "filename": "pyelftools-0.33-py3-none-any.whl"
+     }
+    ],
+    "repair_tools": [
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (main, Nov 13 2026, 20:21:41) [GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+    "runner_image": "quay.io/pypa/manylinux_2_28_x86_64@sha256:d086f64cddcace250ef0f0073583c51b8298159303290a730c9f59bd91edfd2c",
+    "compiler": {
+     "cc": "/opt/rh/gcc-toolset-14/root/usr/bin/cc: cc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-11) Copyright (C) 2024 Free Software Foundation, Inc. This is free software; see the source for copying conditions. There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+     "link": "/opt/rh/gcc-toolset-14/root/usr/bin/ld: GNU ld version 2.41-4.el8_10.1 Copyright (C) 2023 Free Software Foundation, Inc. This program is free software; you may redistribute it under the terms of the GNU General Public License version 3 or (at your option) a later version. This program has absolutely no warranty.",
+     "rustc": "/root/.cargo/bin/rustc: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-unknown-linux-gnu release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.4.4 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "MIT License",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
+  },
+  {
+   "name": "python-crfsuite",
+   "version": "0.9.12",
+   "target": "3.15 win-amd64",
+   "wheel": "python_crfsuite-0.9.12-cp315-cp315-win_amd64.whl",
+   "sha256": "c6b752fafccabe95b43ccd05c1adb9bbb88a05b68284f4435a9ba9c6f2c7cef5",
+   "sdist": "python_crfsuite-0.9.12.tar.gz",
+   "sdist_sha256": "db37fccc3bd8f0c49c28a7697ca79c89d67b3fd5bf119122866169240ac4c480",
+   "builds": [
+    "https://github.com/wheelgap/wheels/actions/runs/46495290729",
+    "https://github.com/wheelgap/wheels/actions/runs/46495306443"
+   ],
+   "tools": {
+    "lock_sha256": "1e2fa182acad571ad28622c231f27d65a123b09d9ff9f99e66c5f57ce1619f08",
+    "packages": [
+     {
+      "name": "cython",
+      "version": "3.3.2",
+      "sha256": "a15465611e6b5b12ae8822a45f53ecc7b0fe47b4e36d21be7d816079fdc7438b",
+      "filename": "cython-3.3.2-cp315-cp315-win_amd64.whl"
+     },
+     {
+      "name": "packaging",
+      "version": "26.4",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "filename": "packaging-26.4-py3-none-any.whl"
+     },
+     {
+      "name": "pip",
+      "version": "26.3",
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "filename": "pip-26.3-py3-none-any.whl"
+     },
+     {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "filename": "setuptools-84.2.1-py3-none-any.whl"
+     },
+     {
+      "name": "wheel",
+      "version": "0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "filename": "wheel-0.48.0-py3-none-any.whl"
+     }
+    ],
+    "repair_packages": [],
+    "repair_tools": [
+     {
+      "requirement": "delvewheel==1.13.2",
+      "sha256": "acdb03e1d7040982db65e525065f08163e9dedad54eeb8c7038be61f76c08816"
+     },
+     {
+      "requirement": "packaging==26.3",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+     },
+     {
+      "requirement": "pefile==2024.8.26",
+      "sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+     },
+     {
+      "requirement": "wheel==0.48.0",
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab"
+     }
+    ],
+    "python": "3.15.2",
+    "python_build": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "runner_image": "20261123.321.1",
+    "compiler": {
+     "cc": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for x64 Copyright (C) Microsoft Corporation. All rights reserved. Compiler Passes: C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe: Version 19.52.37029.0 C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.",
+     "link": "C:\\Program Files\\Microsoft Visual Studio\\18\\Enterprise\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\link.exe: Microsoft (R) Incremental Linker Version 14.52.37029.0 Copyright (C) Microsoft Corporation. All rights reserved. usage: LINK [options] [files] [@commandfile] options: /ALIGN:# /ALLOWBIND[:NO] /ALLOWISOLATION[:NO] /APPCONTAINER[:NO] /ASSEMBLYDEBUG[:DISABLE] /ASSEMBLYLINKRESOURCE:filename /ASSEMBLYMODULE:filename /ASSEMBLYRESOURCE:filename[,[n",
+     "rustc": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.EXE: rustc 1.100.0 (0ef1bc386 2026-11-09) binary: rustc commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a commit-date: 2026-11-09 host: x86_64-pc-windows-msvc release: 1.100.0 LLVM version: 23.1.5",
+     "cmake": "cmake version 4.5.0 CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    }
+   },
+   "licence": "MIT License",
+   "requires_python": ">=3.10",
+   "verified": "2026-11-30",
+   "batch": "https://github.com/wheelgap/wheels/actions/runs/46493460241",
+   "published": "2026-12-06",
+   "publish_run": "https://github.com/wheelgap/wheels/actions/runs/46493460241"
   },
   {
    "name": "pyyaml",
